@@ -1,0 +1,10 @@
+{
+  "author": "Mark-皓天科技",
+  "authorUrl": "",
+  "description": "桌面专用。1,404 词，四题型分开记录，支持每日备份、JSON 导入导出和回滚。",
+  "id": "russian-vocab",
+  "isDesktopOnly": true,
+  "minAppVersion": "0.15.0",
+  "name": "俄语单词",
+  "version": "1.1.0"
+}
